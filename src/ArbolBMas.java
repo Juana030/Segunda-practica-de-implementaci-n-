@@ -15,7 +15,6 @@ public class ArbolBMas {
     }
 
     private String buscarRecursivo(NodoArbolBMas nodo, int clave) {
-
         int i = 0;
 
         // Buscar posición de la clave

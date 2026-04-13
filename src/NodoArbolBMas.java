@@ -3,7 +3,6 @@ import java.util.List;
 
 // Clase que representa un nodo del árbol B+
 public class NodoArbolBMas {
-
     List<Integer> claves;      // Claves del nodo
     List<String> valores;      // Valores solo en hojas
     List<NodoArbolBMas> hijos; // Hijos solo en nodos internos

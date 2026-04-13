@@ -42,7 +42,6 @@ public class Main {
                 case 3:
                     System.out.print("Clave: ");
                     int e = sc.nextInt();
-
                     arbol.eliminar(e);
                     break;
 
